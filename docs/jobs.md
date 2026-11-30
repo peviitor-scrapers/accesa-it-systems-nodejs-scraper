@@ -7,14 +7,14 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (24)
 
-_Generated: 2026-11-29T14:56:56.774Z_
+_Generated: 2026-11-30T18:11:45.056Z_
 
 ### Senior Network Engineer
 
