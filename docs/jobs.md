@@ -10,15 +10,15 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (24)
+## Current Job Listings (22)
 
-_Generated: 2026-12-02T01:01:56.694Z_
+_Generated: 2026-12-03T06:06:39.935Z_
 
 ### Senior Network Engineer
 
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000162725069](https://jobs.smartrecruiters.com/Accesa/744000162725069)
+- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000164759064](https://jobs.smartrecruiters.com/Accesa/744000164759064)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
@@ -121,13 +121,6 @@ _Generated: 2026-12-02T01:01:56.694Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Java Software Engineer with Angular
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154603519](https://jobs.smartrecruiters.com/Accesa/744000154603519)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
 ### Technical Product Owner with German
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000152619179](https://jobs.smartrecruiters.com/Accesa/744000152619179)
@@ -152,13 +145,6 @@ _Generated: 2026-12-02T01:01:56.694Z_
 ### Senior GenAI Engineer (Agentic AI & Databricks)
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000149528839](https://jobs.smartrecruiters.com/Accesa/744000149528839)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### SAP FI CO Consultant with German
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000145739844](https://jobs.smartrecruiters.com/Accesa/744000145739844)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
