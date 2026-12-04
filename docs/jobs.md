@@ -10,18 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (22)
+## Current Job Listings (20)
 
-_Generated: 2026-12-03T06:06:39.935Z_
-
-### Senior Network Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000164759064](https://jobs.smartrecruiters.com/Accesa/744000164759064)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
+_Generated: 2026-12-04T14:14:47.362Z_
 
 ### Data & AI Solutions Architect
 
@@ -124,13 +117,6 @@ _Generated: 2026-12-03T06:06:39.935Z_
 ### Technical Product Owner with German
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000152619179](https://jobs.smartrecruiters.com/Accesa/744000152619179)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Microsoft 365 Software Engineer with German (SharePoint Developer)
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000150076050](https://jobs.smartrecruiters.com/Accesa/744000150076050)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
