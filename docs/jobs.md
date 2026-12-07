@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (20)
+## Current Job Listings (19)
 
-_Generated: 2026-12-06T15:07:56.865Z_
+_Generated: 2026-12-07T18:18:13.664Z_
 
 ### Data & AI Solutions Architect
 
@@ -40,13 +40,6 @@ _Generated: 2026-12-06T15:07:56.865Z_
 ### Senior Android IoT Software Engineer
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000161082752](https://jobs.smartrecruiters.com/Accesa/744000161082752)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### RSA Archer Implementation Consultant
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000161052809](https://jobs.smartrecruiters.com/Accesa/744000161052809)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
