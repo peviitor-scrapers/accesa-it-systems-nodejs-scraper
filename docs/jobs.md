@@ -10,11 +10,18 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (19)
+## Current Job Listings (18)
 
-_Generated: 2026-12-07T18:18:13.664Z_
+_Generated: 2026-12-08T17:35:40.162Z_
+
+### Talent Performance & Development Manager
+
+- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000165964175](https://jobs.smartrecruiters.com/Accesa/744000165964175)
+- **Work Mode:** hybrid
+- **Location:** Cluj-Napoca
+- **Status:** scraped
 
 ### Data & AI Solutions Architect
 
@@ -86,13 +93,6 @@ _Generated: 2026-12-07T18:18:13.664Z_
 - **Location:** România
 - **Status:** scraped
 
-### Talent Performance & Development Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000156751189](https://jobs.smartrecruiters.com/Accesa/744000156751189)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
 ### BI Manager
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154942339](https://jobs.smartrecruiters.com/Accesa/744000154942339)
@@ -117,13 +117,6 @@ _Generated: 2026-12-07T18:18:13.664Z_
 ### Senior Data Platform Engineer (Azure, Databricks, Terraform)
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000149808482](https://jobs.smartrecruiters.com/Accesa/744000149808482)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Senior GenAI Engineer (Agentic AI & Databricks)
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000149528839](https://jobs.smartrecruiters.com/Accesa/744000149528839)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
