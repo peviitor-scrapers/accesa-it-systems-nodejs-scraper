@@ -7,14 +7,14 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
+| Location | Cluj-Napoca |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (18)
+## Current Job Listings (16)
 
-_Generated: 2026-12-10T21:54:04.206Z_
+_Generated: 2026-12-11T22:48:05.418Z_
 
 ### Talent Performance & Development Manager
 
@@ -58,13 +58,6 @@ _Generated: 2026-12-10T21:54:04.206Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Software Engineer with React and Node.js
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000159109889](https://jobs.smartrecruiters.com/Accesa/744000159109889)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
 ### Senior Frontend Software Engineer (Angular) with German
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000159074625](https://jobs.smartrecruiters.com/Accesa/744000159074625)
@@ -98,13 +91,6 @@ _Generated: 2026-12-10T21:54:04.206Z_
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154942339](https://jobs.smartrecruiters.com/Accesa/744000154942339)
 - **Work Mode:** hybrid
 - **Location:** Bucharest
-- **Status:** scraped
-
-### Technical Lead with React
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154936819](https://jobs.smartrecruiters.com/Accesa/744000154936819)
-- **Work Mode:** remote
-- **Location:** România
 - **Status:** scraped
 
 ### Technical Product Owner with German
