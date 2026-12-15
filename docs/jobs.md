@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
-## Current Job Listings (16)
+## Current Job Listings (13)
 
-_Generated: 2026-12-13T20:50:00.661Z_
+_Generated: 2026-12-15T00:19:28.087Z_
 
 ### Talent Performance & Development Manager
 
@@ -79,13 +79,6 @@ _Generated: 2026-12-13T20:50:00.661Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Java Software Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000157980739](https://jobs.smartrecruiters.com/Accesa/744000157980739)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
 ### BI Manager
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154942339](https://jobs.smartrecruiters.com/Accesa/744000154942339)
@@ -103,20 +96,6 @@ _Generated: 2026-12-13T20:50:00.661Z_
 ### Senior Data Platform Engineer (Azure, Databricks, Terraform)
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000149808482](https://jobs.smartrecruiters.com/Accesa/744000149808482)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Senior Golang Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000140857039](https://jobs.smartrecruiters.com/Accesa/744000140857039)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Java Technical Lead
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000139995629](https://jobs.smartrecruiters.com/Accesa/744000139995629)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
