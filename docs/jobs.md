@@ -12,9 +12,9 @@
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (13)
+## Current Job Listings (11)
 
-_Generated: 2026-12-16T01:51:18.808Z_
+_Generated: 2026-12-16T16:38:50.702Z_
 
 ### Talent Performance & Development Manager
 
@@ -58,13 +58,6 @@ _Generated: 2026-12-16T01:51:18.808Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Frontend Software Engineer (Angular) with German
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000159074625](https://jobs.smartrecruiters.com/Accesa/744000159074625)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
 ### SAP Professionals - Join our SAP Talent Community
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000158469999](https://jobs.smartrecruiters.com/Accesa/744000158469999)
@@ -77,13 +70,6 @@ _Generated: 2026-12-16T01:51:18.808Z_
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000158023234](https://jobs.smartrecruiters.com/Accesa/744000158023234)
 - **Work Mode:** remote
 - **Location:** România
-- **Status:** scraped
-
-### BI Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000154942339](https://jobs.smartrecruiters.com/Accesa/744000154942339)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
 - **Status:** scraped
 
 ### Technical Product Owner with German
