@@ -7,14 +7,14 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (11)
+## Current Job Listings (10)
 
-_Generated: 2026-12-17T12:16:37.634Z_
+_Generated: 2026-12-18T11:55:30.937Z_
 
 ### Talent Performance & Development Manager
 
@@ -40,13 +40,6 @@ _Generated: 2026-12-17T12:16:37.634Z_
 ### DevOps Technical Lead with German
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000161324039](https://jobs.smartrecruiters.com/Accesa/744000161324039)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Senior Android IoT Software Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000161082752](https://jobs.smartrecruiters.com/Accesa/744000161082752)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
