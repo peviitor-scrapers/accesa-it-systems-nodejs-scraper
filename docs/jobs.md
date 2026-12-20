@@ -7,14 +7,14 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-19T11:25:37.278Z_
+_Generated: 2026-12-20T11:32:35.306Z_
 
 ### Digital Applications Manager
 
