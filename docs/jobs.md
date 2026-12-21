@@ -7,27 +7,20 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
+| Location | Cluj-Napoca |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (10)
+## Current Job Listings (9)
 
-_Generated: 2026-12-20T11:32:35.306Z_
+_Generated: 2026-12-21T14:04:46.686Z_
 
 ### Digital Applications Manager
 
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000167924230](https://jobs.smartrecruiters.com/Accesa/744000167924230)
+- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000168188464](https://jobs.smartrecruiters.com/Accesa/744000168188464)
 - **Work Mode:** remote
 - **Location:** România
-- **Status:** scraped
-
-### Talent Performance & Development Manager
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000165964175](https://jobs.smartrecruiters.com/Accesa/744000165964175)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
 - **Status:** scraped
 
 ### Data & AI Solutions Architect
