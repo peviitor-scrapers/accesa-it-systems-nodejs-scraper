@@ -7,14 +7,14 @@
 | CIF | 32930567 |
 | Brand | Accesa |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (9)
+## Current Job Listings (8)
 
-_Generated: 2026-12-21T14:04:46.686Z_
+_Generated: 2026-12-22T13:23:40.174Z_
 
 ### Digital Applications Manager
 
@@ -47,13 +47,6 @@ _Generated: 2026-12-21T14:04:46.686Z_
 ### SAP Professionals - Join our SAP Talent Community
 
 - **URL:** [https://jobs.smartrecruiters.com/Accesa/744000158469999](https://jobs.smartrecruiters.com/Accesa/744000158469999)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Senior AI Engineer
-
-- **URL:** [https://jobs.smartrecruiters.com/Accesa/744000158023234](https://jobs.smartrecruiters.com/Accesa/744000158023234)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
