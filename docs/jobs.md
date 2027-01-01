@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.12 |
 | Website | [https://www.accesa.eu](https://www.accesa.eu) |
 | Careers | [https://jobs.smartrecruiters.com/Accesa](https://jobs.smartrecruiters.com/Accesa) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-31T13:49:58.331Z_
+_Generated: 2027-01-01T14:25:49.811Z_
 
 ### Digital Applications Manager
 
